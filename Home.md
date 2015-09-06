@@ -1,14 +1,10 @@
-# Reflect #
-*Reflect* is a physically based spectral renderer.
+# Nanairo #
+*Nanairo* is a physically based spectral renderer.
 
-![cover](https://github.com/byzin/Reflect/wiki/images/cover.jpg "CornelBox!!")
+![cover](https://github.org/byzin/Nanairo/wiki/image/FitnessRoom.png "FitnessRoom")
 
 ## Quick start ##
 
-![operation_buttons](https://github.com/byzin/Reflect/wiki/images/operation_buttons.jpg "OperationButton")  
-Buttons in the red line are main operation buttons.  
-
-1. Push "Load" button and open a file dialog.  
-2. Chose "BlenderSolidBall.refl" from ${project_root}/examples directory.  
-3. Push "Render" button and start rendering.  
-4. When we stop rendering, push "Stop" button.  
+1. Click the "Scene" menu bar and select any scene.
+2. Click the "Layout" menu bar and select the "Rendering layout" menu.
+3. Click the "Render" menu bar and select the "Render" menu.

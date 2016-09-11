@@ -1,7 +1,7 @@
 # Nanairo #
 *Nanairo* is a physically plausible spectral renderer.
 
-![cover](https://github.com/byzin/Nanairo/wiki/image/FitnessRoom.png "FitnessRoom")
+![cover](https://github.com/byzin/Nanairo/wiki/image/RaytracingCamp4.png "RaytracingCamp4")
 
 ## Quick start ##
 

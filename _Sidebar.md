@@ -1,1 +1,0 @@
-* [HOME](https://github.com/byzin/Nanairo/wiki/Home.md)
